@@ -31,12 +31,13 @@
   h2 { color: var(--head); font-size: 1.1rem; font-weight: 600; line-height: 1.25; margin: 0 0 .45rem; }
   nav { font-size: .9rem; margin-bottom: 2rem; }
   nav a { color: var(--muted); }
-  /* Each question is a panel, as the manual's boxes are, with a green edge to start it. */
+  /* Each question is a panel, as the manual's boxes are, with a green edge and a green question. */
   .q {
     background: var(--panel); box-shadow: inset 0 0 0 1px var(--panel-edge);
     border-left: 3px solid var(--accent); border-radius: 10px;
     padding: 1rem 1.15rem; margin-top: 1rem;
   }
+  .q h2 { color: var(--accent); }
   .q p:last-child { margin-bottom: 0; }
 
   /* Each question's id is permanent: links to it are shared outside this page. */
