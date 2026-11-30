@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OBD Dash FAQ</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="description" content="Answers to common questions about OBD Dash.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+  /* The manual's look, cut down to what a list of questions needs. */
+  :root {
+    color-scheme: dark;
+    --bg: #0F1115; --panel: #191C22; --panel-edge: #23272E; --rule: #262A31;
+    --text: #C6C9D1; --head: #E9EAEE; --muted: #8C9099;
+    --accent: #3DD68C;
+    --sans: Archivo, system-ui, sans-serif; --serif: "Source Serif 4", Georgia, serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16.5px/1.58 var(--serif); }
+  main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1rem 3rem; }
+  a { color: var(--accent); }
+  a:hover { color: #7fe8b5; }
+  b { color: var(--head); font-weight: 600; }
+  p { margin: 0 0 .65rem; }
+
+  h1, h2, nav, footer { font-family: var(--sans); }
+  h1 { color: var(--head); font-size: 2.3rem; font-weight: 700; line-height: 1.05; letter-spacing: -.02em; margin: 0 0 1.6rem; }
+  h2 { color: var(--head); font-size: 1.1rem; font-weight: 600; line-height: 1.25; margin: 0 0 .45rem; }
+  nav { font-size: .9rem; margin-bottom: 2rem; }
+  nav a { color: var(--muted); }
+  /* Each question is a panel, as the manual's boxes are, with a green edge to start it. */
+  .q {
+    background: var(--panel); box-shadow: inset 0 0 0 1px var(--panel-edge);
+    border-left: 3px solid var(--accent); border-radius: 10px;
+    padding: 1rem 1.15rem; margin-top: 1rem;
+  }
+  .q p:last-child { margin-bottom: 0; }
+
+  /* Each question's id is permanent: links to it are shared outside this page. */
+  [id] { scroll-margin-top: 1rem; }
+  .anchor { margin-left: .45em; color: var(--muted); text-decoration: none; font-weight: 400; opacity: 0; }
+  :hover > .anchor, .anchor:focus-visible { opacity: 1; }
+  @media (hover: none) { .anchor { opacity: .55; } }
+
+  footer { border-top: 1px solid var(--rule); margin-top: 3rem; padding-top: 1.2rem;
+           font-size: .83rem; line-height: 1.5; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+
+<nav><a href="index.html">&larr; OBD Dash</a> · <a href="manual.html">Manual</a></nav>
+
+<h1>Questions and answers</h1>
+
+<div class="q" id="stop-app">
+  <h2>How do I stop the app?<a class="anchor" href="#stop-app" aria-label="Link to this question">#</a></h2>
+  <p>Turn off <b>Settings › Unattended › Watch the car in the background</b>, then swipe the app
+    away from recent apps. After that, the app only connects to the car while it's open, and it no
+    longer records trips on its own. The notification goes away too.</p>
+</div>
+
+<div class="q" id="hide-notification">
+  <h2>Can I just hide the notification?<a class="anchor" href="#hide-notification" aria-label="Link to this question">#</a></h2>
+  <p>Yes. Long-press it and turn off <b>Car link</b>. Or turn it off in Android
+    <b>Settings › Apps › OBD Dash › Notifications › Car link</b> (on Xiaomi phones:
+    <b>Settings › Apps › Manage apps › OBD Dash › Notifications</b>). On Android 14 and later you
+    can swipe it away, but it comes back when its status changes, such as when you start driving.
+    Either way, the app keeps watching the car.</p>
+</div>
+
+<div class="q" id="trip-cost">
+  <h2>My trip history doesn't show cost.<a class="anchor" href="#trip-cost" aria-label="Link to this question">#</a></h2>
+  <p>Open <b>Settings › Car</b>, and under <b>Fuel</b> enter <b>Price per L</b> (<b>Price per
+    gal</b> if your units are set to Imperial), then tap the <b>Save</b> below it. <b>Currency
+    symbol</b> is optional; it shows in the Cost column's heading.</p>
+  <p>Older trips use the price you set now. Each new trip keeps the price it was driven at, so
+    changing the price later doesn't change past trips.</p>
+</div>
+
+<div class="q" id="leaderboard-delay">
+  <h2>My drive ended but my place on the leaderboard didn't change.<a class="anchor" href="#leaderboard-delay" aria-label="Link to this question">#</a></h2>
+  <p>That's normal. Your phone sends your drives once a day, when it has internet, and the board
+    is updated once a night. A drive can take up to two days to count. Very short drives, under
+    about 500 meters, never count.</p>
+  <p>If it still hasn't counted after two days, open <b>Settings › Leaderboard</b>. It should say
+    <b>On</b>, and <b>Last sent</b> should be within the last day.</p>
+</div>
+
+<footer>
+  <p>Not answered here? Ask on <a href="https://github.com/FahimHT/obd-dash-app/issues">GitHub issues</a>.</p>
+  <p>&copy; 2026 Owl Software. All rights reserved.</p>
+</footer>
+
+</main>
+</body>
+</html>
