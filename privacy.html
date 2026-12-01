@@ -44,7 +44,8 @@
 <p>
   If you allow location, it also records each drive's route: the phone's position once a second
   during a drive, with the car's readings, even with the app closed if you allow location all the
-  time. Routes are kept on your phone for your newest fifty drives and up to 25 you pin. They
+  time. Routes are kept on your phone for your newest fifty drives, up to 25 you pin, and each car's
+  last drive. They
   leave the phone only in your own Google Drive, if you turn on backup, and in an export you make
   yourself.
 </p>
@@ -57,8 +58,9 @@
 <ul>
   <li><strong>The vehicle identification number is never requested.</strong> The app does not ask
       the car for it, so it cannot appear in any record or export.</li>
-  <li><strong>No location outside a drive.</strong> Routes are recorded only while a drive is
-      being recorded. The portal (below) keeps the phone's latest position alone; each one
+  <li><strong>No location recorded outside a drive.</strong> Routes are recorded only while a drive
+      is being recorded. With the car switched off, the dashboard reads the phone's position to say how far
+      the car is, and keeps none of it. The portal (below) keeps the phone's latest position alone; each one
       replaces the last.</li>
   <li>Log files are filtered as they are written, so a vehicle identification number, a pair of
       coordinates or the identifying half of a Bluetooth address cannot be recorded even
@@ -73,7 +75,8 @@
       reaches the vehicle.</li>
   <li><strong>Location</strong> — optional, asked for only after the app has explained what it is
       used for, and covering every use: the route of each drive, the satellite receiver's speed
-      compared against the car's own speedometer, and the phone's position for the portal.</li>
+      compared against the car's own speedometer, the phone's position for the portal, and where
+      you parked.</li>
   <li><strong>Location all the time</strong> — optional, asked for after you allow location, so a
       drive is recorded with the app closed, and the portal hears from a phone left in the car.</li>
   <li><strong>Notifications</strong> — optional, for the ongoing notification shown while the app
@@ -113,6 +116,14 @@
   so OpenFreeMap sees which area is being viewed and your phone's internet address, as any website
   sees a visitor. The route itself is never sent: it is drawn over the map on the phone. No
   account or key is used, and nothing else is shared.
+</p>
+
+<h2 id="parked">Where you parked</h2>
+<p>
+  With the car switched off, the dashboard shows where the last drive ended, read from its route on the
+  phone, and how far the phone is from it. Working that out reads the phone's position while the
+  screen is on; it is not stored or sent. <strong>Directions</strong> hands the car's position to
+  Google Maps, only when you tap it, and Google's own privacy policy covers what happens there.
 </p>
 
 <h2 id="portal">The OBD Dash portal</h2>
